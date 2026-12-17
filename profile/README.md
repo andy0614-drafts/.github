@@ -4,21 +4,20 @@
 
 ## English
 
-**Unfinished and paused projects**
+**Drafts and work in progress**
 
 A category folder of [Andy-0614](https://github.com/Andy-0614). Only public repositories are listed. Everything here is read-only for visitors.
 
 ### Public repositories
 
-_No public repositories yet._
+No public repositories yet.
 
 ## 繁體中文
 
-**未完成與暫停的專案**
+**草稿與未完成**
 
 [Andy-0614](https://github.com/Andy-0614) 的分類資料夾。只列出公開的 repo，訪客一律唯讀。
 
 ### 公開的 repo
 
-_目前沒有公開的 repo。_
-
+目前沒有公開的 repo。
